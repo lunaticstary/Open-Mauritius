@@ -19,7 +19,7 @@ Only finished versions of the game. The game's own code is not open source. All 
 
 ## Credits
 
-- Roads, coast, rivers and names: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [Open Database Licence](https://opendatacommons.org/licenses/odbl/). These data files lie readable inside the game (`content/islands` and `content/rivers`).
+- Roads, coast, rivers and names: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [Open Database Licence](https://opendatacommons.org/licenses/odbl/). These data files lie readable inside the game (`content/islands`).
 - Heights and satellite data: contains modified Copernicus DEM GLO-30 and Copernicus Sentinel data (2017, 2026).
 - Samurai recordings: [tim.kahn](https://freesound.org/s/106014/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), changed for the game.
 - 3D library: [three.js](https://threejs.org), MIT licence.
